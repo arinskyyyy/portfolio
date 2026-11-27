@@ -1,0 +1,81 @@
+{
+  "name": "Chaitanya",
+  "role": "Web Developer",
+  "tagline": "Building fast, interactive web experiences — from clean interfaces to full-stack applications.",
+  "email": "darkskyy.px@gmail.com",
+  "phone": { "label": "+1 (202) 555-0142", "href": "tel:+12025550142" },
+  "year": "2026",
+  "nav": [
+    { "label": "Home", "href": "/" },
+    { "label": "About", "href": "/#about-alt" },
+    { "label": "Contact me", "href": "/#contact" }
+  ],
+  "footerNav": [
+    { "label": "Works", "href": "/#work" },
+    { "label": "About", "href": "/#about-alt" },
+    { "label": "Contact me", "href": "/#contact" }
+  ],
+  "socials": [
+    { "label": "Twitter (X)", "href": "https://x.com/arinskyyyyy" },
+    { "label": "Linktree", "href": "https://linktr.ee/arinskyyyy" }
+  ],
+  "about": {
+    "statement": "I build clean, responsive web applications where thoughtful design and solid engineering meet",
+    "bio": "I'm Chaitanya, a freelance Web Developer in India, working remotely. I build modern, responsive web applications—from interactive music players and admin dashboards to clean authentication flows—focusing on fast performance, intuitive UI, and maintainable code.",
+    "contactLead": "For enquiries or collaborations just reach out to",
+    "contactTail": "and let’s start talking."
+  },
+  "awards": [
+    { "project": "PACE", "award": "SITE OF THE DAY", "year": "2025", "cover": "/assets/award-pace.webp", "alt": "Interface of mobile app" },
+    { "project": "FAUNA", "award": "DEVELOPER AWARD", "year": "2023", "cover": "/assets/award-fauna.webp", "alt": "Demonstration of the logo on the can" },
+    { "project": "LUMEN", "award": "SITE OF THE DAY", "year": "2024", "cover": "/assets/award-lumen.webp", "alt": "Laptop screen with dashboard" },
+    { "project": "NOVA", "award": "FWA OF THE DAY", "year": "2022", "cover": "/assets/award-nova.webp", "alt": "Phone with a dashboard" },
+    { "project": "HALO", "award": "CSS DESIGN AWARD", "year": "2023", "cover": "/assets/award-halo.webp", "alt": "Mockups with interface" },
+    { "project": "ORBIT", "award": "SITE OF THE DAY", "year": "2024", "cover": "/assets/award-orbit.webp", "alt": "Tablet with a dashboard" },
+    { "project": "VARIOUS PROJECTS", "award": "9 HONORABLE MENTIONS", "year": "2019-25", "cover": "/assets/award-various.webp", "alt": "Tablet with a dashboard" }
+  ],
+  "principles": [
+    { "title": "Design sits at the strategy table", "description": "Good design starts before the first pixel — I get involved early, where the real decisions are made.", "icon": "target", "image": "/assets/principle-1.webp", "alt": "Blurred charcoal and cream abstract streaks" },
+    { "title": "Motion with meaning, never decoration", "description": "Every animation earns its place. I use motion to guide, explain, and make things feel inevitable.", "icon": "sparkles", "image": "/assets/principle-2.webp", "alt": "Blurred blue-grey abstract streaks" },
+    { "title": "Simple, for everyone", "description": "Complexity is easy, clarity is hard. I simplify until the product feels obvious to use.", "icon": "smile", "image": "/assets/principle-3.webp", "alt": "Blurred green abstract streaks" },
+    { "title": "Curious and always learning", "description": "I stay close to new tools and ideas, so your product never feels a step behind.", "icon": "compass", "image": "/assets/principle-4.webp", "alt": "Blurred orange abstract streaks" }
+  ],
+  "ticker": "FRONTEND · FULL-STACK · INTERACTIVE WEB · CLEAN CODE",
+  "services": [
+    { "name": "Frontend Development", "image": "/assets/project-illusion-cover.png", "alt": "Illusion music player web interface", "captions": ["Responsive Layouts", "Interactive UI", "Modern JavaScript"] },
+    { "name": "Dashboards & Web Apps", "image": "/assets/project-veldra.png", "alt": "Veldra admin dashboard interface", "captions": ["Admin Panels", "Data Visualization", "Component Architecture"] },
+    { "name": "Auth & Onboarding UI", "image": "/assets/project-signup.jpg", "alt": "Glassmorphic sign up screen", "captions": ["Login & Sign Up", "Form Validation", "Accessible Controls"] },
+    { "name": "Full-Stack Integration", "image": "/assets/project-illusion-showcase.jpg", "alt": "Illusion SyncRoom Stereo authentication screen", "captions": ["REST & Realtime APIs", "Media & Audio Apps", "Deployment & Speed"] }
+  ],
+  "gallery": {
+    "heading": "Each new project is a step forward — ",
+    "headingMuted": "a chance to learn and grow",
+    "images": [
+      { "src": "/assets/orbit-1.webp", "alt": "Fitness dashboard app on a phone in the dark" },
+      { "src": "/assets/orbit-2.webp", "alt": "Holographic dashboard floating above a glass laptop" },
+      { "src": "/assets/orbit-3.webp", "alt": "Health platform landing page on a laptop" },
+      { "src": "/assets/orbit-4.webp", "alt": "Analytics dashboard on a desktop monitor with cacti" },
+      { "src": "/assets/orbit-5.webp", "alt": "Analytics dashboard on a laptop resting on a rock" },
+      { "src": "/assets/orbit-6.webp", "alt": "Hand holding a phone at golden hour" },
+      { "src": "/assets/orbit-7.webp", "alt": "Laptop showing a dashboard on a red velvet couch" },
+      { "src": "/assets/orbit-8.webp", "alt": "Two runners in motion with red light trails" },
+      { "src": "/assets/orbit-9.webp", "alt": "Project work sample" },
+      { "src": "/assets/orbit-10.webp", "alt": "Project work sample" },
+      { "src": "/assets/orbit-11.webp", "alt": "Project work sample" },
+      { "src": "/assets/orbit-12.webp", "alt": "Project work sample" }
+    ]
+  },
+  "faq": [
+    { "q": "What kind of work do you take on?", "a": "I build custom websites, interactive web apps, admin dashboards, and clean front-end interfaces — working solo from concept to deployment." },
+    { "q": "How do you work with clients?", "a": "I work independently and remotely from India. Every project starts with scoping out your goals, followed by regular progress updates and direct communication with me throughout the build." },
+    { "q": "Do you work with development teams?", "a": "I handle the full build myself right now, from UI implementation to back-end integration, and I can also collaborate smoothly with your existing team or codebase when needed." },
+    { "q": "What does a project cost?", "a": "Every project is quoted as a fixed fee based on scope, so you know the exact cost upfront with no hourly surprises." },
+    { "q": "How soon can you start?", "a": "I'm currently available for new projects and can usually start within one to two weeks. Send a message through the form below and I'll reply within a day." }
+  ],
+  "contact": {
+    "heading": "To start a project, collaborate, or discuss, this is the best place to begin",
+    "label": "GET IN TOUCH",
+    "text": "Tell me a bit about what you're working on — I'll get back to you within a day"
+  },
+  "ring": ["/assets/ring-1.webp", "/assets/ring-2.webp", "/assets/ring-3.webp", "/assets/ring-4.webp", "/assets/ring-5.webp", "/assets/ring-6.webp", "/assets/ring-7.webp"]
+}
